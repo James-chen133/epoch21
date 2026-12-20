@@ -1,1 +1,4 @@
 weights/epoch=21-step=8866.ckpt filter=lfs diff=lfs merge=lfs -text
+weights/RoBERTa/model.safetensors filter=lfs diff=lfs merge=lfs -text
+weights/DINVO2_SteerViT/model.safetensors filter=lfs diff=lfs merge=lfs -text
+weights/SteerViT_checkpoint/steervit_dinov2_base.pth filter=lfs diff=lfs merge=lfs -text
